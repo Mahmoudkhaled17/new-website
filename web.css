@@ -1,0 +1,191 @@
+
+*{
+    margin: 0px;
+}
+
+header{
+    position: relative;
+    display: flex;
+     justify-content: center;
+    align-items: center; 
+    flex-direction: column; 
+    background-image: url("Gemini_Generated_Image_9mbjmb9mbjmb9mbj.png");
+    height: 3000px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    margin: auto;
+    
+}
+
+header h1{
+    font-family: 'Momo Signature', cursive;
+    text-align: center ;
+    font-size: 100px;
+    
+    color: black;
+    text-shadow: 50px 50px 5px gray;
+    
+
+}
+
+
+header h2{
+    font-family: 'Sixtyfour', cursive;
+    text-align: center ;
+    font-size: 50px;
+    color: brown;
+    margin-top: 100px;
+    
+}
+header h3{
+    font-family: 'Sixtyfour', cursive;
+    text-align: center ;
+    font-size: 50px;
+    background-color: blue;
+    border:solid 2px;
+    margin-top: 50px;
+    padding: 100px;
+    border-radius: 30%;    
+}
+header a{
+    text-decoration: none;
+    color:white;
+}
+header  h4{
+    position: absolute;
+    bottom:20px;
+    text-decoration: none;
+    color: black;
+    font-size: 200px;
+    border: 2px solid white;
+    border-radius: 10%;
+
+}
+
+main{
+ background-color: gray;
+    height:auto;
+    
+}
+main .container{
+    
+    padding-top: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;;
+
+}
+main .container div{
+    display: block;
+    text-align: center;
+    
+}
+main .container div img{
+    
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    border: solid 5px black;
+    
+}
+main .container div h2{
+    font-family: 'Sixtyfour', cursive;
+    font-size: 100px;
+    color: white;
+    text-align: center;
+}
+main .container div h3{
+    margin: 100px;
+    font-family: 'Sixtyfour', cursive;
+    font-size: 50px;
+    color: black;
+    text-align: center;
+}
+main .container div h4{
+    display: inline-block;
+    border:black solid 2px;
+    font-family: 'Sixtyfour', cursive;
+    font-size: 30px;
+    background-color: blue;
+    color: white;
+    text-align: center;
+    padding: 70px;
+
+}
+main .container2{
+    margin-top: 400px;
+    text-align: center;
+    color: white;
+    font-family: 'Momo Trust Display', cursive;
+    font-size: 100px;
+    width:70% ;
+    margin-left: auto;
+    margin-right: auto;
+
+    
+
+}
+main .container2 p{
+    font-size: 80px;
+}
+main .container3{
+    width: 70%;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 200px;
+}
+
+main .container3 div{
+    margin-bottom: 50px;
+    display: flex;
+    justify-content: space-between;
+}
+main .container3 div p{
+    width: 1300px;
+    height: 900px;
+    color : white;
+    background-color: blue;
+    font-size: 100px;
+    display: grid;
+    place-items: center;
+
+    margin-bottom: 100px;
+    
+}
+
+nav{
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+    font-size: 100px;
+}
+nav button{
+ width: 600px;
+ height: 300px;
+ font-size: 100px;
+border: 2px solid black;
+border-radius: 30%;
+background-color: aqua;
+
+
+}
+
+main section div{
+    padding-top: 100px;
+    display: none;
+    width:70%;
+    margin-top: 100px;
+    margin-right:  auto;
+    margin-left: auto;
+    text-align: center;
+    font-size: 100px;
+    border: 2px dashed;
+    border-radius: 20%;
+    
+
+
+}
